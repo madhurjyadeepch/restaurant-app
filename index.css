@@ -1,5 +1,4 @@
 
-
 body {
     margin: 0;
     font-family: 'Smythe', sans-serif;
@@ -8,11 +7,11 @@ body {
 .main-section {
     padding: 67px 46px;
     padding-bottom: 53px;
+    position: relative;
 }
 
 .mobile-container {
     width: 600px;
-    border: 1px solid black;
     margin: 0 auto;
     padding: 0;
 }
@@ -48,8 +47,7 @@ header h2 {
     padding-bottom: 46px;
     margin-bottom: 46px;
 }
-.food-container:nth-child
-}
+
 .food-container img{
     height: 89px;
     object-fit: cover;
@@ -69,7 +67,12 @@ header h2 {
     align-items: center;
     border-radius: 50%;
     margin: 8px 0 0 0;
+    cursor: pointer;
 
+}
+
+.add-icon:hover, .add-icon:focus {
+    background-color: gainsboro;
 }
 
 .food-details {
@@ -89,20 +92,21 @@ header h2 {
 
 .billing-info > h1 {
     text-align: center;
+    margin-bottom: 64px;
 }
 
 .food-text h2 {
     color: #8B8B8B;
     font-size: 16px;
-    font-weight: 400;
-    margin: 0 0 8px 0;
+    font-weight: 300;
+    width: 100%;
 }
 
 
 
 .food-text p {
     font-size: 20px;
-    font-weight: 400;
+    font-weight: 300;
     margin: 0;
 }
 
@@ -110,7 +114,7 @@ header h2 {
     margin-left: 31px;
 }
 
-#complete-order-btn {
+#complete-order-btn, form button{
     font-family: 'Verdana', sans-serif;
     font-size: 16px;
     width: 100%;
@@ -120,12 +124,117 @@ header h2 {
     border-radius: 3px;
     color: white;
     font-weight: bold;
+    cursor: pointer;
+}
 
+#complete-order-btn:hover, #complete-order-btn:focus, form button:hover, form button:focus {
+    background-color:#065F46;
 }
 
 #billing-info-food {
     border-bottom: 2px solid #393333;
+    margin-bottom: 14px;
 }
+
+.hidden {
+    display: none !important;
+}
+
+.individual-food-billing, .individual-food-billing > div {
+    display: flex;
+    font-size: 28px;
+    font-weight: 200;
+
+}
+
+.individual-food-billing p{
+    margin: 0;
+
+}
+
+.individual-food-billing {
+    justify-content: space-between;
+    margin-bottom: 17px;
+
+}
+
+.individual-food-billing > div {
+    gap: 11px;
+}
+
+.individual-food-billing button {
+    background: none;
+    border: none;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color: #BBBBBB;
+    cursor: pointer;
+}
+
+.individual-food-billing button:hover, .individual-food-billing button:focus {
+    text-decoration: underline;
+}
+
+.total-price-container {
+    display: flex;
+    justify-content: space-between;
+    font-size: 28px;
+    padding: 0 auto;
+
+}
+
+.total-price-container > p {
+    margin: 0 0 53px 0;
+}
+
+
+.price {
+    font-size: 20px;
+}
+
+form {
+    position: fixed;
+    text-align: center;
+    background-color: white;
+    width: 524px;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    padding: 24px;
+
+}
+
+form h1 {
+    font-size: 24px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold; 
+    margin: 47px 110px;
+}
+
+input {
+    display: block;
+    border: 1px solid #757575;
+    height: 70px;
+    border-radius: 4px;
+    color: #757575;
+    margin: 23px auto;
+    width: 100%;
+    padding: 10px 24px; 
+    box-sizing: border-box;
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#order-confirmation-message {
+    color: #065F46;
+    font-size: 32px;
+    font-weight: 200;
+    text-align: center;
+    background-color: #ECFDF5;
+    padding: 44px 0;
+    
+}
+
 
 
 

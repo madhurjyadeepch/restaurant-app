@@ -23,56 +23,63 @@
                     <div class="food-details">
                         <img src="assets/pizza-graphic.png" alt="Graphic of a pizza.">
                         <div class="food-text">
-                            <h1>Pizza</h1>
+                            <h1 id="pizza-title">Pizza</h1>
                             <h2>pepperoni, mushroom, mozarella</h2>
-                            <p>$14</p>
+                            <p id="pizza-price">$14</p>
                         </div>
                     </div>
-                    <div class="add-icon">+</div>
+                    <div class="add-icon" data-add="pizza">+</div>
                 </div>
 
                 <div class="food-container" id="hamburger">
                     <div class="food-details">
                         <img src="assets/hamburger-graphic.png" alt="Graphic of a hamburger.">
                         <div class="food-text">
-                            <h1>Hamburger</h1>
+                            <h1 id="hamburger-title">Hamburger</h1>
                             <h2>bacon, cheese, lettuce</h2>
-                            <p>$12</p>
+                            <p id="hamburger-price">$12</p>
                         </div>
                     </div>
-                    <h1 class="add-icon">+</h1>
+                    <h1 class="add-icon" data-add="hamburger">+</h1>
                 </div>
 
                 <div class="food-container" id="beer">
                     <div class="food-details">
                         <img src="assets/beer-graphic.png" alt="Graphic of a beer.">
                         <div class="food-text">
-                            <h1>Beer</h1>
+                            <h1 id="beer-title">Beer</h1>
                             <h2>grain, hops, yeast, water</h2>
-                            <p>$12</p>
+                            <p id="beer-price">$12</p>
                         </div>
                     </div>
-                    <h1 class="add-icon">+</h1>
+                    <h1 class="add-icon" data-add="beer">+</h1>
                 </div>
 
             </section>
 
-            <section class="billing-info">
+            <section class="billing-info hidden">
 
                 <h1>Your order</h1>
                 <div id="billing-info-food">
-
                 </div>
-                <div>
+                <div class="total-price-container">
                     <h1>Total price: </h1>
-                    <p></p>
+                    <p id="total-price" class="price"></p>
                 </div>
                 <button id="complete-order-btn">Complete Order</button>
 
             </section>
+
+            <form class="hidden" id="payment-modal">
+                <h1>Enter card details</h1>
+                <input type="text" name="name" placeholder="Enter your name" required />
+                <input type="number" name="cardNumber" placeholder="Enter card number" required />
+                <input type="number" name="cvv" placeholder="Enter CVV" required />
+                <button id="pay-btn" type="submit">Pay</button>
+            </form>
         </main>
 
     </div>
-    <script href="./index.js"></script>
+    <script src="./index.js"></script>
 </body>
 </html>
