@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order - Restaurant</title>
+    <link rel="stylesheet" href="./index.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Smythe&display=swap"
+        rel="stylesheet">
+</head>
+<body>
+    <div class="mobile-container">
+        <header>
+            <h1>Jimmy's Diner</h1>
+            <h2>The best burgers in town</h2>
+        </header>
+        <main class="main-section">
+            <section>
+                <div class="food-container" id="pizza">
+                    <div class="food-details">
+                        <img src="assets/pizza-graphic.png" alt="Graphic of a pizza.">
+                        <div class="food-text">
+                            <h1>Pizza</h1>
+                            <h2>pepperoni, mushroom, mozarella</h2>
+                            <p>$14</p>
+                        </div>
+                    </div>
+                    <div class="add-icon">+</div>
+                </div>
+
+                <div class="food-container" id="hamburger">
+                    <div class="food-details">
+                        <img src="assets/hamburger-graphic.png" alt="Graphic of a hamburger.">
+                        <div class="food-text">
+                            <h1>Hamburger</h1>
+                            <h2>bacon, cheese, lettuce</h2>
+                            <p>$12</p>
+                        </div>
+                    </div>
+                    <h1 class="add-icon">+</h1>
+                </div>
+
+                <div class="food-container" id="beer">
+                    <div class="food-details">
+                        <img src="assets/beer-graphic.png" alt="Graphic of a beer.">
+                        <div class="food-text">
+                            <h1>Beer</h1>
+                            <h2>grain, hops, yeast, water</h2>
+                            <p>$12</p>
+                        </div>
+                    </div>
+                    <h1 class="add-icon">+</h1>
+                </div>
+
+            </section>
+
+            <section class="billing-info">
+
+                <h1>Your order</h1>
+                <div id="billing-info-food">
+
+                </div>
+                <div>
+                    <h1>Total price: </h1>
+                    <p></p>
+                </div>
+                <button id="complete-order-btn">Complete Order</button>
+
+            </section>
+        </main>
+
+    </div>
+    <script href="./index.js"></script>
+</body>
+</html>

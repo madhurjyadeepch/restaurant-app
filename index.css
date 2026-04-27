@@ -1,0 +1,131 @@
+
+
+body {
+    margin: 0;
+    font-family: 'Smythe', sans-serif;
+}
+
+.main-section {
+    padding: 67px 46px;
+    padding-bottom: 53px;
+}
+
+.mobile-container {
+    width: 600px;
+    border: 1px solid black;
+    margin: 0 auto;
+    padding: 0;
+}
+
+header {
+    background-image: url(./assets/header.png);
+    background-size: cover;
+    height: 167px;
+    box-sizing: border-box;
+    padding: 46px 0 0 46px;
+    
+
+}
+
+header h1 {
+    margin: 0 0 7px 0;
+    font-size: 39px;
+    color: white;
+    font-weight: 400;
+}
+
+header h2 {
+    color: white;
+    font-size: 22px;
+    margin: 0;
+    font-weight: 400;
+}
+
+.food-container {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #D2D2D2;
+    padding-bottom: 46px;
+    margin-bottom: 46px;
+}
+.food-container:nth-child
+}
+.food-container img{
+    height: 89px;
+    object-fit: cover;
+}
+
+.add-icon{
+    font-family: 'Inter', sans-serif;
+    font-size: 32px;
+    font-weight: 200;
+    color: #3C3C3C;
+    height: 28px;
+    width: 28px;
+    padding: 9px;
+    border: 1px solid #DEDEDE;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    margin: 8px 0 0 0;
+
+}
+
+.food-details {
+    display: flex;
+}
+
+
+
+.food-text h1, .billing-info h1 {
+    font-size: 28px;
+    font-weight: 400;
+    margin: 0 0 8px 0;
+    color: black;
+    
+
+}
+
+.billing-info > h1 {
+    text-align: center;
+}
+
+.food-text h2 {
+    color: #8B8B8B;
+    font-size: 16px;
+    font-weight: 400;
+    margin: 0 0 8px 0;
+}
+
+
+
+.food-text p {
+    font-size: 20px;
+    font-weight: 400;
+    margin: 0;
+}
+
+.food-text {
+    margin-left: 31px;
+}
+
+#complete-order-btn {
+    font-family: 'Verdana', sans-serif;
+    font-size: 16px;
+    width: 100%;
+    background: #16DB99;
+    border: none;
+    padding: 18px;
+    border-radius: 3px;
+    color: white;
+    font-weight: bold;
+
+}
+
+#billing-info-food {
+    border-bottom: 2px solid #393333;
+}
+
+
+
